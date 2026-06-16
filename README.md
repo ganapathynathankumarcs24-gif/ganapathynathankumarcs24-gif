@@ -17,7 +17,11 @@
 
 ## 🧩 Competitive Programming
 
-🔗 LeetCode: https://leetcode.com/u/HdvlKPxrGh/
+🔗 LeetCode:
+## 🏆 LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/https://leetcode.com/u/HdvlKPxrGh/?theme=dark&font=Nunito&ext=heatmap)
+
 
 💡 Passionate about solving algorithmic challenges and strengthening problem-solving skills through consistent practice.
 📈 Always learning, always building.
