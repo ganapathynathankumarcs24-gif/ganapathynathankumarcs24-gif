@@ -19,7 +19,6 @@
 
 🔗 LeetCode:
 ## 🏆 LeetCode Stats
-## 🏆 LeetCode Stats
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/HdvlKPxrGh?theme=dark&font=Nunito&ext=heatmap)
 
