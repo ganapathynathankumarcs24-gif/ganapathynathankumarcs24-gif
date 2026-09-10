@@ -20,7 +20,7 @@
 🔗 LeetCode:
 ## 🏆 LeetCode Stats
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/HdvlKPxrGh?theme=dark&font=Nunito&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ganapathy_Nathan?theme=light&font=Emblema%20One)
 
 
 💡 Passionate about solving algorithmic challenges and strengthening problem-solving skills through consistent practice.
